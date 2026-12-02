@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:23:51+08:00",
+  "updated_at": "2026-12-02T17:15:25+08:00",
   "source_status": [
     {
       "name": "B站搜索",
@@ -79,6 +79,34 @@
     }
   ],
   "feeds": [
+    {
+      "title": "【二重螺旋】卡关就看！1.8装备系统玩法与打造攻略，萌新入门指南！",
+      "url": "https://www.bilibili.com/video/BV1qZ1rzCEWH",
+      "published_at": "2026-12-02T17:03:23+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "【火队挂机焚诀1.8】卡嘉当主C怎么构筑？2溯0阶专武也能挂密函99波！魔之楔 配队 配装 点位构筑  一个视频讲清楚为什么这样带！",
+      "url": "https://www.bilibili.com/video/BV1hd1vzDEHy",
+      "published_at": "2026-12-02T01:11:27+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "二重螺旋卡嘉武器和魔之楔怎么搭配",
+      "url": "https://www.bilibili.com/video/BV1951qz4EfA",
+      "published_at": "2026-12-01T21:28:51+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "外网攻略博主盛赞《二重螺旋》卡嘉：炮台召唤+灰烬引爆，火系输出新答案，汽笛版本上线，火系变天！配装作业全解，告别刮痧！",
+      "url": "https://www.bilibili.com/video/BV1nj1ezbEPg",
+      "published_at": "2026-12-01T20:38:50+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
     {
       "title": "【二重螺旋】卡嘉-角色攻略：武器、魔之楔、配队一图流养成攻略",
       "url": "https://www.bilibili.com/video/BV11b1vzuEYY",
@@ -225,20 +253,6 @@
       "published_at": "2026-11-19T17:04:06+08:00",
       "source_name": "B站",
       "type": "阵容线索"
-    },
-    {
-      "title": "【二重螺旋】抱歉...是我没发挥出黎瑟大人的全部实力",
-      "url": "https://www.bilibili.com/video/BV1AJsb6JE9a",
-      "published_at": "2026-11-19T16:00:48+08:00",
-      "source_name": "B站",
-      "type": "视频"
-    },
-    {
-      "title": "【二重螺旋】SP黎瑟狩月人之阶3S记录",
-      "url": "https://www.bilibili.com/video/BV1y5sS6VEBv",
-      "published_at": "2026-11-18T19:51:13+08:00",
-      "source_name": "B站",
-      "type": "视频"
     },
     {
       "title": "【二重螺旋】3分钟看懂1.7狩月人之阶优化+分组赛SSS配队配装配卡【焚诀】",
@@ -392,13 +406,6 @@
       "type": "阵容线索"
     },
     {
-      "title": "[狩月人之阶] 4溯法露茜3S出分53秒169.6w配装配队分享",
-      "url": "https://www.bilibili.com/video/BV1RoHX68ETb",
-      "published_at": "2026-10-08T22:44:18+08:00",
-      "source_name": "B站",
-      "type": "阵容线索"
-    },
-    {
       "title": "【二重螺旋】历代狩月人之阶高分阵容大乱斗！无属性环境谁最强？1.6版本SSS级阵容花落谁家？！",
       "url": "https://www.bilibili.com/video/BV1GLHD6DEVc",
       "published_at": "2026-10-08T10:34:51+08:00",
@@ -411,13 +418,6 @@
       "published_at": "2026-10-07T16:59:14+08:00",
       "source_name": "B站",
       "type": "视频"
-    },
-    {
-      "title": "月阶凹分，配装在2P",
-      "url": "https://www.bilibili.com/video/BV1wNpM6HE2z",
-      "published_at": "2026-10-07T15:21:28+08:00",
-      "source_name": "B站",
-      "type": "配装线索"
     },
     {
       "title": "【二重螺旋1.6】新双枪灾厄武器：血染织羽——如何快速高效的刷取？用什么阵容？4把就毕业！",
