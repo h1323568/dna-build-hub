@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-11T10:58:27+08:00",
+  "updated_at": "2026-12-12T03:04:12+08:00",
   "source_status": [
     {
       "name": "B站搜索",
-      "ok": false,
-      "error": "HTTP Error 412: Precondition Failed"
+      "ok": true,
+      "count": 60
     }
   ],
   "builds": [
@@ -80,6 +80,265 @@
   ],
   "feeds": [
     {
+      "title": "【二重螺旋】全自动「梦魇迷境」！解放双手轻松刷满毕业装冲榜！",
+      "url": "https://www.bilibili.com/video/BV1YcCtztEsw",
+      "published_at": "2026-12-11T20:37:15+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "【二重螺旋1.8】最新版本的雷队攻略——黎瑟、煜明、扶疏魔之楔到底带什么？黎瑟配合单手剑灾厄武器该怎么构筑？一个视频教会你配装和点位构筑！",
+      "url": "https://www.bilibili.com/video/BV1nmC4zMEFc",
+      "published_at": "2026-12-11T20:12:40+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "【二重螺旋】1.8梦乡荣耀的迷境245层04.57，芙罗拉配装",
+      "url": "https://www.bilibili.com/video/BV16HCWztEjR",
+      "published_at": "2026-12-11T12:18:02+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "【二重螺旋】不吹不黑！11个小时步入梦乡老登的真实体验",
+      "url": "https://www.bilibili.com/video/BV1E3CLzAE3J",
+      "published_at": "2026-12-10T13:35:43+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "【二重螺旋】卡嘉皮肤反而被低估？恶作剧天使测评+配色搭配攻略",
+      "url": "https://www.bilibili.com/video/BV1Z4CczREGd",
+      "published_at": "2026-12-09T17:00:00+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "【二重螺旋1.8】黎瑟浴火最新毕业配装配队攻略：适合萌新宝宝观看，手把手教你怎么刷魔之楔！周本又刷什么呢？",
+      "url": "https://www.bilibili.com/video/BV1d4CczREsa",
+      "published_at": "2026-12-08T17:05:36+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "〖二重螺旋〗没新C也能拿满奖励？1.8上半戏剧超低配攻略，轻松拿下卡嘉！",
+      "url": "https://www.bilibili.com/video/BV1d8CczXET1",
+      "published_at": "2026-12-08T17:00:00+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "新活动步入梦乡装备详解！让你轻松踏入138层！【二重螺旋】",
+      "url": "https://www.bilibili.com/video/BV1LCkZz7Epg",
+      "published_at": "2026-12-08T16:19:38+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "【二重螺旋】一周后的步入梦乡战况如何？狩月周报第18期",
+      "url": "https://www.bilibili.com/video/BV1cdkmzbEtt",
+      "published_at": "2026-12-07T12:58:07+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "〖二重螺旋〗步入梦乡怎么快速发育？卡米拉低配冲百层，挂机刷装备养成资源！",
+      "url": "https://www.bilibili.com/video/BV1PCCKznEdB",
+      "published_at": "2026-12-06T17:00:00+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "【二重螺旋】速通新活动！暗金装备来袭！1.8版本活动全面速刷攻略",
+      "url": "https://www.bilibili.com/video/BV15FkYz6EPm",
+      "published_at": "2026-12-05T19:26:24+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "【二重螺旋】总榜前30 芙罗拉配装推荐 想要称号的快来！",
+      "url": "https://www.bilibili.com/video/BV1GQkxzQEHy",
+      "published_at": "2026-12-05T00:06:43+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "【二重螺旋】步入梦乡攻略 暗黑like刷宝玩法 暗金神装！随机词条！阵容推荐/魔之楔搭配/装备选择",
+      "url": "https://www.bilibili.com/video/BV1BFkxz4Ebg",
+      "published_at": "2026-12-04T18:57:07+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】1.8已更新!萌新入坑回坑当前版本内容速览",
+      "url": "https://www.bilibili.com/video/BV11kkpzcEBz",
+      "published_at": "2026-12-04T14:42:10+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "【二重螺旋】卡关就看！1.8装备系统玩法与打造攻略，萌新入门指南！",
+      "url": "https://www.bilibili.com/video/BV1qZ1rzCEWH",
+      "published_at": "2026-12-02T17:03:23+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "【火队挂机焚诀1.8】卡嘉当主C怎么构筑？2溯0阶专武也能挂密函99波！魔之楔 配队 配装 点位构筑  一个视频讲清楚为什么这样带！",
+      "url": "https://www.bilibili.com/video/BV1hd1vzDEHy",
+      "published_at": "2026-12-02T01:11:27+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "二重螺旋卡嘉武器和魔之楔怎么搭配",
+      "url": "https://www.bilibili.com/video/BV1951qz4EfA",
+      "published_at": "2026-12-01T21:28:51+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "外网攻略博主盛赞《二重螺旋》卡嘉：炮台召唤+灰烬引爆，火系输出新答案，汽笛版本上线，火系变天！配装作业全解，告别刮痧！",
+      "url": "https://www.bilibili.com/video/BV1nj1ezbEPg",
+      "published_at": "2026-12-01T20:38:50+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "【二重螺旋】卡嘉-角色攻略：武器、魔之楔、配队一图流养成攻略",
+      "url": "https://www.bilibili.com/video/BV11b1vzuEYY",
+      "published_at": "2026-12-01T17:00:21+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】卡嘉角色攻略 火队超级辅助已上线！角色机制详解/配装阵容作业",
+      "url": "https://www.bilibili.com/video/BV1ZZ1azQE1Q",
+      "published_at": "2026-12-01T15:10:00+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】大火歌能否重铸荣光，卡嘉又该改何去何从！ 狩月周报VOL.17",
+      "url": "https://www.bilibili.com/video/BV1Xy1QzAE6s",
+      "published_at": "2026-11-30T12:50:07+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "【二重螺旋】卡嘉养成提前准备攻略！魔之楔、武器、技能与配队解析",
+      "url": "https://www.bilibili.com/video/BV1Qk1LzZE7o",
+      "published_at": "2026-11-29T19:30:00+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】新玩法前瞻 牢角色集体翻身！暗金装备+角色强化+玩法全汇总",
+      "url": "https://www.bilibili.com/video/BV1VB1LzaEpS",
+      "published_at": "2026-11-29T17:19:44+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "《二重螺旋》制作人访谈",
+      "url": "https://www.bilibili.com/video/BV1ap1jzhEwY",
+      "published_at": "2026-11-29T14:06:40+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "1.8魔楔爆料！光队+武器！火队+技能！难道说女仆真能喝汤？！二重螺旋1.8全新魔之楔",
+      "url": "https://www.bilibili.com/video/BV1yE1KzWEEY",
+      "published_at": "2026-11-28T12:54:21+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "二重螺旋1.8周本刷取，新mod分析!卡嘉强度与配队前瞻",
+      "url": "https://www.bilibili.com/video/BV1Q91WzpEoY",
+      "published_at": "2026-11-27T15:17:23+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】有了灾厄单手剑之后，小黎瑟可以爽刷争衡和竞逐了",
+      "url": "https://www.bilibili.com/video/BV1myyzzDELP",
+      "published_at": "2026-11-25T18:21:31+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "《二重螺旋》利兹贝尔，通过远程武器叠加灾厄大剑buff避开1.7版本追加伤害bug的手法配装思路",
+      "url": "https://www.bilibili.com/video/BV1MGyVzmEtu",
+      "published_at": "2026-11-22T16:40:25+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "【二重螺旋】1.7萌新入坑挂机+活动推荐阵容",
+      "url": "https://www.bilibili.com/video/BV12mss6CE3x",
+      "published_at": "2026-11-19T17:04:06+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】3分钟看懂1.7狩月人之阶优化+分组赛SSS配队配装配卡【焚诀】",
+      "url": "https://www.bilibili.com/video/BV1fwsU6aEWP",
+      "published_at": "2026-11-18T14:08:27+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】1.7狩月人之阶攻略！新版爬塔机制详解+强势阵容推荐 对单对群版本答案",
+      "url": "https://www.bilibili.com/video/BV1x1s16iECG",
+      "published_at": "2026-11-18T12:31:46+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "二重螺旋调整后的灾厄单手剑如何配装！伤害如何！【1.7无解谜题】",
+      "url": "https://www.bilibili.com/video/BV1XLW96NEaX",
+      "published_at": "2026-11-12T13:39:35+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "【焚诀】真区化神！单手剑-无解谜题-适配角色推荐丨配队丨配装丨配卡【二重螺旋】",
+      "url": "https://www.bilibili.com/video/BV1fsWu6nEqL",
+      "published_at": "2026-11-10T18:11:18+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋1.7】灾厄单手剑：无解谜题——黎瑟浴火毕业配装配队，颗秒boss。灾厄武器的到来让SP黎瑟直接登神！",
+      "url": "https://www.bilibili.com/video/BV1TyWu6qEoB",
+      "published_at": "2026-11-10T16:10:37+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "黎瑟浴火-颗秒联袂全boss毕业配队配装分享，灾厄剑化吾为王！",
+      "url": "https://www.bilibili.com/video/BV1YhWT6BEAH",
+      "published_at": "2026-11-10T14:36:16+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】煜明7溯坐稳雷队专辅！止流7溯值得练吗？新魔之楔配装与配队详解",
+      "url": "https://www.bilibili.com/video/BV1svxe6qEYn",
+      "published_at": "2026-10-30T18:27:42+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "自瞄大雷狙！二重螺旋黎瑟·浴火技能解析与配装攻略！",
+      "url": "https://www.bilibili.com/video/BV1Pvx36uEBs",
+      "published_at": "2026-10-28T11:30:00+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
       "title": "「二重螺旋」当前版本全角色武器推荐一图流（示例条目）",
       "url": "https://www.bilibili.com/",
       "published_at": "2026-10-26T12:30:00+08:00",
@@ -96,6 +355,20 @@
       "manual": true
     },
     {
+      "title": "挺烧心的！二重螺旋1.7mod副本改动，刷取窍门！灾厄武器刷取推荐",
+      "url": "https://www.bilibili.com/video/BV1naH56PEmd",
+      "published_at": "2026-10-25T18:01:36+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "不烧心的~二重螺旋1.7全角色刷取、关键队伍mod配装推荐",
+      "url": "https://www.bilibili.com/video/BV1w8H56iEKJ",
+      "published_at": "2026-10-25T17:50:04+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
       "title": "新角色机制解析与配装前瞻（示例条目）",
       "url": "https://www.gamersky.com/",
       "published_at": "2026-10-25T14:00:00+08:00",
@@ -110,6 +383,132 @@
       "source_name": "Wiki",
       "type": "配装线索",
       "manual": true
+    },
+    {
+      "title": "【二重螺旋1.7】最新版本的水队攻略伊薇、止流、水主魔之楔到底带什么？又如何去高效挂机呢？一个视频教会你配装和点位构筑！",
+      "url": "https://www.bilibili.com/video/BV1kXna6UEgm",
+      "published_at": "2026-10-24T00:12:38+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "【二重螺旋1.7】最新版本的雷队攻略——黎瑟、止流、煜明魔之楔到底带什么？又如何去高效挂机呢？一个视频教会你配装和点位构筑！",
+      "url": "https://www.bilibili.com/video/BV1jZnz6bEjK",
+      "published_at": "2026-10-22T01:11:18+08:00",
+      "source_name": "B站",
+      "type": "配装线索"
+    },
+    {
+      "title": "【二重螺旋】黎瑟浴火角色攻略 有框你不打？角色解析/魔之楔/配装阵容作业",
+      "url": "https://www.bilibili.com/video/BV1nqJf6DEvT",
+      "published_at": "2026-10-20T15:30:00+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "福利拉满了！【二重螺旋】属于陀螺的大乱斗时代正式开启！无属性阵容搭配的版本答案来袭！",
+      "url": "https://www.bilibili.com/video/BV1YBpt68ERF",
+      "published_at": "2026-10-09T21:53:55+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】历代狩月人之阶高分阵容大乱斗！无属性环境谁最强？1.6版本SSS级阵容花落谁家？！",
+      "url": "https://www.bilibili.com/video/BV1GLHD6DEVc",
+      "published_at": "2026-10-08T10:34:51+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】狩月人低配与满配165~170W分手把手详细实战教学",
+      "url": "https://www.bilibili.com/video/BV1q9HC6rE81",
+      "published_at": "2026-10-07T16:59:14+08:00",
+      "source_name": "B站",
+      "type": "视频"
+    },
+    {
+      "title": "【二重螺旋1.6】新双枪灾厄武器：血染织羽——如何快速高效的刷取？用什么阵容？4把就毕业！",
+      "url": "https://www.bilibili.com/video/BV1aYaL6mELC",
+      "published_at": "2026-09-29T10:10:00+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋1.6】打皎皎币99波就27分钟，挂密函99波也只要25分钟！学还是不学？艾达（伊薇）+水主+止流是什么阵容？",
+      "url": "https://www.bilibili.com/video/BV1gxeH6vEJE",
+      "published_at": "2026-09-15T23:34:55+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "二重螺旋1.6版本，艾达挂机皎皎币 阵容推荐",
+      "url": "https://www.bilibili.com/video/BV1qrY86aENB",
+      "published_at": "2026-09-10T00:02:02+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】法露茜毕业养成全作业！角色机制详解 避坑这些魔之楔 含7溯解析/机制解析/配装阵容作业",
+      "url": "https://www.bilibili.com/video/BV1nUb363Ezi",
+      "published_at": "2026-09-08T15:22:00+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "1.5版本，狩月人之阶巅峰赛，挂机刷票阵容推荐",
+      "url": "https://www.bilibili.com/video/BV1nk4Q6SEHV",
+      "published_at": "2026-08-30T09:43:01+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "二重螺旋，灾厄重剑粉毛，mod搭配，阵容搭配及输出手法分享",
+      "url": "https://www.bilibili.com/video/BV1HY836LEhh",
+      "published_at": "2026-08-18T22:43:17+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【焚诀】轻松通关！且试锋芒阵容分享丨无灾厄+全免费角色&amp;武器丨【二重螺旋】",
+      "url": "https://www.bilibili.com/video/BV1oNgW6pEz1",
+      "published_at": "2026-08-13T16:30:18+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】新魔之楔夜航70扼守本54分钟点位和阵容推荐，强强联合才是王道！",
+      "url": "https://www.bilibili.com/video/BV1f4M26SEso",
+      "published_at": "2026-08-05T23:17:29+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【机傀大乱斗】无尽131阵容配置参考攻略",
+      "url": "https://www.bilibili.com/video/BV16uMB6FEJt",
+      "published_at": "2026-08-05T00:35:42+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】入坑回坑玩家低配沉浸式戏剧阵容推荐，速刷希尔妲攻略",
+      "url": "https://www.bilibili.com/video/BV1wk316aEKy",
+      "published_at": "2026-07-29T18:26:10+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "【二重螺旋】入坑回坑攻略来啦！前期挂机阵容+角色获取推荐！",
+      "url": "https://www.bilibili.com/video/BV12v3i65EBY",
+      "published_at": "2026-07-28T14:45:08+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
+    },
+    {
+      "title": "二重螺旋阵容怎么搭配？看完这期视频就懂了",
+      "url": "https://www.bilibili.com/video/BV1avg16GEDe",
+      "published_at": "2026-07-22T21:55:58+08:00",
+      "source_name": "B站",
+      "type": "阵容线索"
     }
   ]
 }
